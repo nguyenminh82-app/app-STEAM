@@ -1,0 +1,6 @@
+{
+  "name": "STEAM 5E-EDP Lesson Planner",
+  "description": "An interactive full-stack app for designing kindergarten STEAM lesson plans using the 5E and EDP models, powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
